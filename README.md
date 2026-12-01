@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1353" height="955" alt="image" src="https://github.com/user-attachments/assets/92f32fde-8d57-4484-8bab-5ac4d1ac6dde" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -71,37 +72,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+<img width="1600" height="810" alt="image" src="https://github.com/user-attachments/assets/d38fdbb9-09f0-48c0-bda7-218b52f90fdf" />
 
-### A. Positive displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
 
 ## FORMULA
 
@@ -113,7 +85,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="1397" height="1600" alt="image" src="https://github.com/user-attachments/assets/c1544e66-f733-4d4f-922a-b5d602f5c013" />
+
 
 **Figure 4:** LVDT characteristics
 
